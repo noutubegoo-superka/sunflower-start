@@ -141,19 +141,10 @@
       color: #3B2314;
     }
 
-    /* Анимация покачивания острова и плавающих бейджей */
-    @keyframes islandFloat {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-8px); }
-    }
-
+    /* Анимация покачивания плавающих бейджей */
     @keyframes bobSlow {
       0%, 100% { transform: translateY(0) rotate(-1deg); }
       50% { transform: translateY(-6px) rotate(1deg); }
-    }
-
-    .animate-island {
-      animation: islandFloat 4.5s ease-in-out infinite;
     }
 
     .animate-bob-1 { animation: bobSlow 3.2s ease-in-out infinite; }
@@ -266,126 +257,37 @@
           </div>
         </div>
 
-        <!-- Правая колонка: Пиксельный остров-ферма -->
+        <!-- Правая колонка: Видео-обзор с обложкой -->
         <div class="relative mx-auto w-full max-w-md lg:col-span-6 lg:max-w-lg">
-          <div class="animate-island relative">
+          <div class="relative">
             <!-- Плавающие игровые бейджи -->
-            <div class="animate-bob-1 absolute -left-2 top-8 z-20 flex items-center gap-1.5 rounded-lg border-4 border-woodBorder bg-white px-3 py-1.5 text-woodBorder shadow-[0_4px_0_rgba(0,0,0,0.3)] sm:left-0">
+            <div class="animate-bob-1 pointer-events-none absolute -left-2 -top-5 z-20 flex items-center gap-1.5 rounded-lg border-4 border-woodBorder bg-white px-3 py-1.5 text-woodBorder shadow-[0_4px_0_rgba(0,0,0,0.3)] sm:-left-4">
               <span>💎</span>
               <span class="font-display text-sm font-black">+20</span>
             </div>
 
-            <div class="animate-bob-2 absolute -right-2 top-16 z-20 flex items-center gap-1.5 rounded-lg border-4 border-woodBorder bg-white px-3 py-1.5 text-woodBorder shadow-[0_4px_0_rgba(0,0,0,0.3)] sm:right-2">
+            <div class="animate-bob-2 pointer-events-none absolute -right-2 -top-5 z-20 flex items-center gap-1.5 rounded-lg border-4 border-woodBorder bg-white px-3 py-1.5 text-woodBorder shadow-[0_4px_0_rgba(0,0,0,0.3)] sm:-right-4">
               <span>🌸</span>
               <span class="font-display text-sm font-black">$FLOWER</span>
             </div>
 
-            <div class="animate-bob-3 absolute bottom-10 right-2 z-20 flex items-center gap-1.5 rounded-lg border-4 border-woodBorder bg-[#FFD54F] px-3 py-1.5 text-woodBorder shadow-[0_4px_0_rgba(0,0,0,0.3)] sm:right-6">
+            <div class="animate-bob-3 pointer-events-none absolute -bottom-4 right-4 z-20 flex items-center gap-1.5 rounded-lg border-4 border-woodBorder bg-[#FFD54F] px-3 py-1.5 text-woodBorder shadow-[0_4px_0_rgba(0,0,0,0.3)] sm:right-6">
               <span>🎁</span>
               <span class="font-display text-sm font-black">NFT</span>
             </div>
 
-            <!-- SVG Пиксельный остров-ферма -->
-            <svg class="mx-auto w-full drop-shadow-[0_14px_0_rgba(11,58,87,0.55)]" viewBox="0 0 360 320" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
-              <!-- Белая пена вокруг острова -->
-              <rect x="40" y="250" width="280" height="24" fill="#A5E5FA" fill-opacity="0.55"/>
-              <rect x="28" y="236" width="304" height="24" fill="#A5E5FA" fill-opacity="0.45"/>
-
-              <!-- Обрыв / земля под островом -->
-              <rect x="44" y="220" width="272" height="44" fill="#8B5A2B"/>
-              <rect x="56" y="220" width="248" height="36" fill="#A36B36"/>
-              <rect x="44" y="252" width="272" height="12" fill="#5D3A1A"/>
-              <rect x="64" y="232" width="16" height="12" fill="#6D4420"/>
-              <rect x="190" y="238" width="22" height="10" fill="#6D4420"/>
-              <rect x="260" y="228" width="18" height="12" fill="#6D4420"/>
-
-              <!-- Верхняя трава острова -->
-              <rect x="36" y="64" width="288" height="162" fill="#3E8321"/>
-              <rect x="44" y="56" width="272" height="162" fill="#59B035"/>
-              <rect x="68" y="76" width="48" height="24" fill="#6DC744"/>
-              <rect x="220" y="88" width="56" height="28" fill="#6DC744"/>
-              <rect x="92" y="176" width="60" height="24" fill="#6DC744"/>
-
-              <!-- Деревянный домик / лавка -->
-              <rect x="132" y="34" width="96" height="58" fill="#5D3A1A"/>
-              <rect x="140" y="42" width="80" height="42" fill="#B57B40"/>
-              <rect x="124" y="28" width="112" height="20" fill="#8B5A2B"/>
-              <rect x="132" y="22" width="96" height="12" fill="#D98B4E"/>
-              <rect x="168" y="60" width="24" height="24" fill="#3B2314"/>
-              <rect x="146" y="56" width="14" height="14" fill="#FFD54F"/>
-              <rect x="200" y="56" width="14" height="14" fill="#FFD54F"/>
-
-              <!-- Грядка -->
-              <rect x="64" y="118" width="124" height="84" fill="#6D4420"/>
-              <rect x="70" y="124" width="112" height="72" fill="#8B5A2B"/>
-              <rect x="60" y="112" width="12" height="14" fill="#C48A52"/>
-              <rect x="176" y="112" width="12" height="14" fill="#C48A52"/>
-              <rect x="60" y="196" width="12" height="14" fill="#C48A52"/>
-              <rect x="176" y="196" width="12" height="14" fill="#C48A52"/>
-              <rect x="72" y="116" width="104" height="6" fill="#A36B36"/>
-
-              <!-- Подсолнух 1 -->
-              <g transform="translate(82, 128)">
-                <rect x="10" y="22" width="6" height="16" fill="#3E8321"/>
-                <rect x="4" y="4" width="18" height="18" fill="#FFD54F"/>
-                <rect x="8" y="0" width="10" height="26" fill="#FFB300"/>
-                <rect x="0" y="8" width="26" height="10" fill="#FFB300"/>
-                <rect x="8" y="8" width="10" height="10" fill="#5D3A1A"/>
-              </g>
-              <!-- Подсолнух 2 -->
-              <g transform="translate(116, 128)">
-                <rect x="10" y="22" width="6" height="16" fill="#3E8321"/>
-                <rect x="4" y="4" width="18" height="18" fill="#FFD54F"/>
-                <rect x="8" y="0" width="10" height="26" fill="#FFB300"/>
-                <rect x="0" y="8" width="26" height="10" fill="#FFB300"/>
-                <rect x="8" y="8" width="10" height="10" fill="#5D3A1A"/>
-              </g>
-              <!-- Тыква -->
-              <g transform="translate(148, 138)">
-                <rect x="10" y="0" width="4" height="6" fill="#3E8321"/>
-                <rect x="2" y="6" width="20" height="18" fill="#F97316"/>
-                <rect x="6" y="6" width="12" height="18" fill="#FB923C"/>
-                <rect x="10" y="6" width="4" height="18" fill="#EA580C"/>
-              </g>
-              <!-- Росток -->
-              <g transform="translate(88, 168)">
-                <rect x="8" y="8" width="6" height="12" fill="#22C55E"/>
-                <rect x="2" y="6" width="6" height="6" fill="#4ADE80"/>
-                <rect x="14" y="6" width="6" height="6" fill="#4ADE80"/>
-              </g>
-
-              <!-- Сундук -->
-              <g transform="translate(216, 138)">
-                <rect x="0" y="8" width="44" height="32" fill="#3B2314"/>
-                <rect x="4" y="12" width="36" height="24" fill="#B57B40"/>
-                <rect x="4" y="12" width="36" height="8" fill="#D99B5A"/>
-                <rect x="0" y="20" width="44" height="6" fill="#3B2314"/>
-                <rect x="18" y="18" width="8" height="10" fill="#FFD54F"/>
-                <rect x="20" y="20" width="4" height="6" fill="#B45309"/>
-              </g>
-
-              <!-- Дерево -->
-              <g transform="translate(254, 70)">
-                <rect x="16" y="34" width="12" height="26" fill="#6D4420"/>
-                <rect x="6" y="10" width="32" height="28" fill="#2E6F1A"/>
-                <rect x="10" y="2" width="24" height="28" fill="#3E8321"/>
-                <rect x="12" y="6" width="14" height="12" fill="#59B035"/>
-                <rect x="14" y="14" width="6" height="6" fill="#EF4444"/>
-                <rect x="26" y="18" width="6" height="6" fill="#EF4444"/>
-              </g>
-
-              <!-- Персонаж (Бампкин) -->
-              <g transform="translate(206, 84)">
-                <rect x="4" y="0" width="24" height="10" fill="#6D3B22"/>
-                <rect x="6" y="10" width="20" height="14" fill="#F2BE8A"/>
-                <rect x="10" y="14" width="3" height="5" fill="#1E293B"/>
-                <rect x="19" y="14" width="3" height="5" fill="#1E293B"/>
-                <rect x="8" y="19" width="3" height="2" fill="#F87171"/>
-                <rect x="21" y="19" width="3" height="2" fill="#F87171"/>
-                <rect x="6" y="24" width="20" height="12" fill="#DC2626"/>
-                <rect x="8" y="36" width="16" height="6" fill="#1E3A8A"/>
-              </g>
-            </svg>
+            <!-- Рамка с видео и обложкой -->
+            <div class="overflow-hidden rounded-2xl border-4 border-woodBorder bg-black shadow-[0_12px_0_rgba(11,58,87,0.55)]">
+              <video
+                src="Дизайн без названия (5) (1).mp4"
+                poster="Без названия (9).jpg"
+                controls
+                playsinline
+                preload="metadata"
+                class="block w-full bg-black">
+                Ваш браузер не поддерживает видео.
+              </video>
+            </div>
           </div>
         </div>
       </div>
