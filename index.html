@@ -309,4 +309,68 @@
           </div>
           <h3 class="font-display text-xl font-extrabold text-woodBorder">Забирай стартовый бонус</h3>
           <p class="mt-2 text-base font-bold leading-relaxed text-[#5D3A1A]">
-            Жми кнопку <strong>«ИГРАТЬ»</strong>, создай ферму и
+            Жми кнопку <strong>«ИГРАТЬ»</strong>, создай ферму и сразу получи <strong>+20 гемов</strong>, <strong>3 тотема ускорения</strong> и <strong>25 Love Charms</strong>.
+          </p>
+        </div>
+
+        <!-- Шаг 2 -->
+        <div class="wood-panel p-6">
+          <div class="font-display mb-4 inline-flex h-12 w-12 items-center justify-center rounded-lg border-4 border-woodBorder bg-[#73D93B] text-xl font-black text-woodBorder shadow-[0_3px_0_rgba(0,0,0,0.2)]">
+            2
+          </div>
+          <h3 class="font-display text-xl font-extrabold text-woodBorder">Переведи игру на русский</h3>
+          <p class="mt-2 text-base font-bold leading-relaxed text-[#5D3A1A]">
+            Открой нашу инструкцию по кнопке с глобусом, чтобы удобно перевести интерфейс игры на русский язык.
+          </p>
+        </div>
+
+        <!-- Шаг 3 -->
+        <div class="wood-panel p-6">
+          <div class="font-display mb-4 inline-flex h-12 w-12 items-center justify-center rounded-lg border-4 border-woodBorder bg-[#2AABEE] text-xl font-black text-white shadow-[0_3px_0_rgba(0,0,0,0.2)]">
+            3
+          </div>
+          <h3 class="font-display text-xl font-extrabold text-woodBorder">Расти ферму и выводи</h3>
+          <p class="mt-2 text-base font-bold leading-relaxed text-[#5D3A1A]">
+            Заходи в <strong>Телеграм-канал с поддержкой на русском</strong>, изучай советы по рынку и выводи токены <strong>$FLOWER</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t-4 border-[#0E4D73] bg-[#1474AA] py-6 text-center text-sm font-bold text-sky-100">
+    <p>© 2026 Sunflower Land — Партнёрская страница и поддержка новичков</p>
+  </footer>
+
+  <!-- СКРИПТ С ПЕРЕМЕННЫМИ ДЛЯ ССЫЛОК -->
+  <script>
+    // =========================================================================
+    // ТВОИ РАБОЧИЕ ССЫЛКИ (применяются ко всем кнопкам автоматически):
+    // =========================================================================
+    const REFERRAL_LINK = "https://sunflower-land.com/play/?ref=MEGAni";
+    const TELEGRAM_CHANNEL_LINK = "https://t.me/sfl_world_ru";
+    const RUSSIAN_GUIDE_LINK = "https://www.youtube.com/watch?v=Gf5oIi-K2sk";
+    // =========================================================================
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('[data-link="referral"]').forEach((btn) => {
+        btn.href = REFERRAL_LINK;
+        btn.target = '_blank';
+        btn.rel = 'noopener noreferrer';
+      });
+
+      document.querySelectorAll('[data-link="telegram"]').forEach((btn) => {
+        btn.href = TELEGRAM_CHANNEL_LINK;
+        btn.target = '_blank';
+        btn.rel = 'noopener noreferrer';
+      });
+
+      document.querySelectorAll('[data-link="translate"]').forEach((btn) => {
+        btn.href = RUSSIAN_GUIDE_LINK;
+        btn.target = '_blank';
+        btn.rel = 'noopener noreferrer';
+      });
+    });
+  </script>
+</body>
+</html>
